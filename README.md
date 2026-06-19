@@ -1,31 +1,20 @@
 # 钟云姣个人作品集网站
 
-## 预览
+这是适用于 GitHub Pages 的扁平化版本。所有网页、样式、脚本和图片都位于同一层，不需要单独上传图片文件夹。
 
-双击 `预览网站.cmd`，或直接打开 `index.html`。
+## 上传
 
-网站无需安装依赖即可预览和部署，包含：
+1. 在 GitHub 新建一个公开仓库。
+2. 点击 `uploading an existing file`。
+3. 打开本文件夹，按 `Ctrl + A` 全选所有文件，再拖进 GitHub 上传区域。
+4. 等待全部文件上传完成，点击 `Commit changes`。
 
-- 中英文切换及语言记忆
-- 空间与视觉作品筛选
-- 5 个完整项目案例
-- 全屏项目详情与图片灯箱
-- 桌面端和移动端响应式布局
-- 减少动态效果适配
+## 发布
 
-## 更新
+1. 打开仓库的 `Settings`。
+2. 进入 `Pages`。
+3. 在 `Build and deployment` 中选择 `Deploy from a branch`。
+4. Branch 选择 `main`，目录选择 `/ (root)`，点击 `Save`。
+5. 等待几分钟，GitHub 会显示网站网址。
 
-- 页面结构：`index.html`
-- 项目内容与中英文文案：`app.js`
-- 视觉样式：`styles.css`
-- 优化后的作品图片：`assets/`
-
-微信二维码与中英文简历尚未提供，因此相关入口按约定保持隐藏。
-
-## 腾讯云部署
-
-1. 购买域名并完成实名认证与 ICP 备案。
-2. 创建腾讯云 COS 存储桶，开启静态网站功能。
-3. 将当前目录中的 `index.html`、`app.js`、`styles.css` 和 `assets/` 上传。
-4. 设置默认首页为 `index.html`，绑定备案域名和 HTTPS。
-5. 为 `assets/` 设置长期缓存，为 HTML 设置短缓存。
+注意：不要只上传 `index.html`、`styles.css` 和 `app.js`，需要全选本文件夹中的所有文件。

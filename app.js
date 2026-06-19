@@ -54,8 +54,8 @@ const projects = [
     subtitle: { zh: "原村土布农业展览馆", en: "Yuancun Handwoven Cloth Museum" },
     type: { zh: "非遗展览馆设计", en: "Intangible Heritage Exhibition" },
     meta: { zh: "河北 · 石家庄 · 1,296 m²", en: "Shijiazhuang, Hebei · 1,296 m²" },
-    cover: "assets/cloth-cover.jpg",
-    images: ["assets/cloth-01.jpg", "assets/cloth-02.jpg", "assets/cloth-03.jpg", "assets/cloth-04.jpg", "assets/cloth-05.jpg"],
+    cover: "./cloth-cover.jpg",
+    images: ["./cloth-01.jpg", "./cloth-02.jpg", "./cloth-03.jpg", "./cloth-04.jpg", "./cloth-05.jpg"],
     research: {
       zh: [
         { label: "目标人群", value: "品牌合作方、原料供应方、当地学生与游客。研学与工艺体验是重要使用场景。" },
@@ -85,8 +85,8 @@ const projects = [
     subtitle: { zh: "“莫奈花园”沉浸式展览", en: "Monet Garden Immersive Exhibition" },
     type: { zh: "沉浸式展览设计", en: "Immersive Exhibition" },
     meta: { zh: "北京 · 500 m²", en: "Beijing · 500 m²" },
-    cover: "assets/monet-cover.jpg",
-    images: ["assets/monet-01.jpg", "assets/monet-02.jpg", "assets/monet-03.jpg", "assets/monet-04.jpg"],
+    cover: "./monet-cover.jpg",
+    images: ["./monet-01.jpg", "./monet-02.jpg", "./monet-03.jpg", "./monet-04.jpg"],
     research: {
       zh: [
         { label: "核心受众", value: "艺术爱好者、年轻人及情侣是主要人群，本地居民和游客构成次要受众。" },
@@ -116,8 +116,8 @@ const projects = [
     subtitle: { zh: "北京服装学院校园操场设计", en: "BIFT Campus Ground Design" },
     type: { zh: "校园环境与铺装设计", en: "Campus Environment Design" },
     meta: { zh: "北京 · 朝阳", en: "Chaoyang, Beijing" },
-    cover: "assets/youth-cover.jpg",
-    images: ["assets/youth-01.jpg", "assets/youth-02.jpg", "assets/youth-03.jpg"],
+    cover: "./youth-cover.jpg",
+    images: ["./youth-01.jpg", "./youth-02.jpg", "./youth-03.jpg"],
     research: {
       zh: [
         { label: "使用人群", value: "大学生是主要使用者；教师、周边居民和儿童在空闲时段与周末共同使用场地。" },
@@ -147,8 +147,8 @@ const projects = [
     subtitle: { zh: "AIGC 交互叙事体验", en: "AIGC Interactive Narrative" },
     type: { zh: "交互与动态图像设计", en: "Interactive & Motion Design" },
     meta: { zh: "个人项目", en: "Personal Project" },
-    cover: "assets/rabbit-cover.jpg",
-    images: ["assets/rabbit-01.jpg", "assets/rabbit-02.jpg", "assets/rabbit-03.jpg", "assets/rabbit-04.jpg"],
+    cover: "./rabbit-cover.jpg",
+    images: ["./rabbit-01.jpg", "./rabbit-02.jpg", "./rabbit-03.jpg", "./rabbit-04.jpg"],
     research: {
       zh: [
         { label: "文本来源", value: "以《爱丽丝梦游仙境》为蓝本，聚焦“好奇心如何引领人穿越现实与幻想边界”。" },
@@ -178,9 +178,9 @@ const projects = [
     subtitle: { zh: "插画、编辑与商业视觉", en: "Illustration, Editorial & Commercial Visuals" },
     type: { zh: "视觉与平面设计", en: "Visual & Graphic Design" },
     meta: { zh: "个人与课程项目", en: "Personal & Academic Work" },
-    cover: "assets/visual-cover.jpg",
+    cover: "./visual-cover.jpg",
     galleryGroups: [
-      { id: "ecom", title: { zh: "电商设计", en: "E-commerce Design" }, files: ["assets/graphic-ecom-long.jpg"] },
+      { id: "ecom", title: { zh: "电商设计", en: "E-commerce Design" }, files: ["./graphic-ecom-long.jpg"] },
       { id: "banner", title: { zh: "易拉宝设计", en: "Display Banner Design" }, count: 7, start: 2 },
       { id: "flyer", title: { zh: "单页设计", en: "Flyer Design" }, count: 8, start: 2 },
       { id: "calendar", title: { zh: "台历设计", en: "Calendar Design" }, count: 6 },
@@ -306,7 +306,7 @@ function groupImages(group) {
   if (group.files) return group.files;
   const start = group.start || 1;
   return Array.from({ length: group.count }, (_, index) =>
-    `assets/graphic-${group.id}-${String(index + start).padStart(2, "0")}.jpg`
+    `./graphic-${group.id}-${String(index + start).padStart(2, "0")}.jpg`
   );
 }
 
